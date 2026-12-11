@@ -5,7 +5,7 @@
 ### Full-Stack Developer | Builder | Problem Solver
 
 Computer Science graduate who builds and ships production software.
-Recently relocated to Charlotte, NC
+Charlotte, NC
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-2E6FB8?style=for-the-badge&logo=vercel&logoColor=white)](https://skrt0215port.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/stevenk1998/)
@@ -17,7 +17,7 @@ Recently relocated to Charlotte, NC
 
 ## About Me
 
-I'm a Computer Science graduate from the New York Institute of Technology who builds full-stack applications end to end, from gathering requirements to deploying and maintaining production systems. I independently designed and built a production operations platform that was adopted across an organization, and I work with LLM integration, automated data pipelines, and multi-tenant architecture. My background in operations management shapes how I approach technical problems: I care about systems that actually work in the real world.
+I'm a Computer Science graduate from the New York Institute of Technology and Developer for Ally Financial who builds full-stack applications end to end, from gathering requirements to deploying and maintaining production systems. I independently designed and built a production operations platform that was adopted across an organization, and I work with LLM integration, automated data pipelines, and multi-tenant architecture. My background in operations management shapes how I approach technical problems: I care about systems that actually work in the real world.
 
 ---
 
