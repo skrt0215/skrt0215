@@ -4,7 +4,7 @@
 
 ### Software Engineer | Test Automation | Full-Stack
 
-I build software that holds up in production, and the tooling that proves it does.
+I build software that holds up in production, and the tooling that proves it does.<br/>
 Charlotte, NC
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-2E6FB8?style=for-the-badge&logo=vercel&logoColor=white)](https://skrt0215port.vercel.app/)
